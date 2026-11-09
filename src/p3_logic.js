@@ -51,7 +51,7 @@ function prVal(p) { return p.k === 'e1' || p.k === 'w' ? fKg(Math.round(p.v * 10
 function setTxt(x, def) {
   if (!x) return '—';
   if (def.t === 'time') return (x.s || 0) + ' s';
-  if (def.t === 'cardio') return f2(x.m || 0) + ' min' + (x.d ? ' · ' + f2(x.d) + ' km' : '');
+  if (def.t === 'cardio') { const p = []; if (x.m || (!x.d && !x.kcal)) p.push(f2(x.m || 0) + ' min'); if (x.d) p.push(f2(x.d) + ' km'); if (x.kcal) p.push(Math.round(x.kcal) + ' kcal'); return p.join(' · '); }
   if (def.t === 'bw') return (x.w ? '+' + f2(x.w) + ' kg × ' : '') + (x.r || 0) + ' reps';
   return f2(x.w || 0) + ' kg × ' + (x.r || 0);
 }
@@ -245,7 +245,7 @@ function editWorkout(w) {
   const ex = (w.ex || []).map(e => {
     const def = getEx(e.id);
     return { key: uid(), id: e.id, n: e.n || def.n, slot: e.slot || null, rmin: null, rmax: null, rest: restFor(def, st), ss: !!e.ss, sug: null, note: e.note || '',
-      sets: (e.sets || []).map(x => ({ key: uid(), t: x.t || 'n', done: true, w: toStr(x.w), r: x.r != null ? String(x.r) : '', s: x.s != null ? String(x.s) : '', m: toStr(x.m), d: toStr(x.d), rpe: x.rpe != null ? toStr(x.rpe) : '', p: {} })) };
+      sets: (e.sets || []).map(x => ({ key: uid(), t: x.t || 'n', done: true, w: toStr(x.w), r: x.r != null ? String(x.r) : '', s: x.s != null ? String(x.s) : '', m: toStr(x.m), d: toStr(x.d), kcal: x.kcal, rpe: x.rpe != null ? toStr(x.rpe) : '', p: {} })) };
   });
   startActive({ id: w.id, editing: w.id, name: w.name, routineId: w.routineId || null, start: w.start, end: w.end, ex, note: w.note || '', feel: w.feel || null, example: !!w.example });
 }
@@ -254,7 +254,7 @@ function setValues(x, def) {
   const o = { t: x.t || 'n' };
   if (def.t === 'wr' || def.t === 'bw') { const r = v('r'); if (!r || r < 0) return null; const w = v('w'); if (def.t === 'wr' && w == null && !S().profile.settings.guide) return null; o.w = Math.max(0, w || 0); o.r = Math.round(r); }
   else if (def.t === 'time') { const sv = v('s'); if (!sv) return null; o.s = Math.round(sv); }
-  else { const m = v('m'), d = v('d'); if (!m && !d) return null; o.m = m || 0; o.d = d || 0; }
+  else { const m = v('m'), d = v('d'), k = num(x.kcal); if (!m && !d && !k) return null; o.m = m || 0; o.d = d || 0; if (k) o.kcal = Math.round(k); }
   const rpe = num(x.rpe); if (rpe) o.rpe = clamp(rpe, 1, 10);
   return o;
 }
