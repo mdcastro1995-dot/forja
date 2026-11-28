@@ -1,14 +1,14 @@
 {
  "name": "Forja",
  "short_name": "Forja",
- "description": "Tu guía de entrenamiento: rutinas, progreso y recuperación.",
+ "description": "Tu entrenador personal: una visita por mes y lo que toca cada día.",
  "lang": "es",
  "start_url": "./",
  "scope": "./",
  "display": "standalone",
  "orientation": "portrait",
- "background_color": "#EEF2F1",
- "theme_color": "#0E7C73",
+ "background_color": "#0A0A0C",
+ "theme_color": "#0A0A0C",
  "icons": [
   {
    "src": "icons/icon-192.png",

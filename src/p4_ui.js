@@ -20,22 +20,13 @@ const IC = {
   link: 'M9.5 14.5l5-5M10 6.5l1.5-1.5a4 4 0 0 1 5.7 5.7L15.5 12.5M14 17.5l-1.5 1.5a4 4 0 0 1-5.7-5.7L8.5 11.5',
   bolt: 'M13 2L4 14h7l-1 8 9-12h-7z', stop: 'M7 7h10v10H7z', copy: 'M9 9h10v10H9zM5 15V5h10',
   refresh: 'M20 11a8 8 0 0 0-14.7-4.3L4 8M4 3v5h5M4 13a8 8 0 0 0 14.7 4.3L20 16M20 21v-5h-5',
-  arrowR: 'M5 12h14M13 6l6 6-6 6', mic: 'M12 3a3 3 0 0 0-3 3v6a3 3 0 0 0 6 0V6a3 3 0 0 0-3-3zM5 11a7 7 0 0 0 14 0M12 18v3', dumbbell: 'M6.5 6.5v11M3.5 9v6M17.5 6.5v11M20.5 9v6M6.5 12h11',
+  arrowR: 'M5 12h14M13 6l6 6-6 6', gear: 'M12 15a3 3 0 1 0 0-6 3 3 0 0 0 0 6zM19.4 13a7.6 7.6 0 0 0 0-2l2-1.6-2-3.4-2.4 1a7.4 7.4 0 0 0-1.7-1L15 3.5h-4l-.4 2.5a7.4 7.4 0 0 0-1.7 1l-2.4-1-2 3.4 2 1.6a7.6 7.6 0 0 0 0 2l-2 1.6 2 3.4 2.4-1a7.4 7.4 0 0 0 1.7 1l.4 2.5h4l.4-2.5a7.4 7.4 0 0 0 1.7-1l2.4 1 2-3.4z', cal: 'M4 6h16v14H4zM4 10h16M8 3v4M16 3v4', book: 'M4 5a2 2 0 0 1 2-2h13v16H6a2 2 0 0 0-2 2zM4 21V5M8 7h7', video: 'M3 6h12v12H3zM15 10l6-3v10l-6-3z', search: 'M11 18a7 7 0 1 0 0-14 7 7 0 0 0 0 14zM20 20l-4-4', user: 'M12 12a4 4 0 1 0 0-8 4 4 0 0 0 0 8zM4 21a8 8 0 0 1 16 0', mic: 'M12 3a3 3 0 0 0-3 3v6a3 3 0 0 0 6 0V6a3 3 0 0 0-3-3zM5 11a7 7 0 0 0 14 0M12 18v3', dumbbell: 'M6.5 6.5v11M3.5 9v6M17.5 6.5v11M20.5 9v6M6.5 12h11',
 };
 function Icon({ n, fill, bold, size }) {
   return html`<svg class=${'ic' + (fill ? ' fill' : '') + (bold ? ' bold' : '')} viewBox="0 0 24 24" aria-hidden="true" style=${size ? `width:${size}px;height:${size}px` : null}><path d=${IC[n]} /></svg>`;
 }
 function Logo() {
   return html`<svg class="logo" viewBox="0 0 32 32" aria-hidden="true"><circle cx="16" cy="16" r="15" fill="var(--accent)" /><circle cx="16" cy="16" r="10" fill="none" stroke="var(--on-accent-line)" stroke-width="2" /><circle cx="16" cy="16" r="3.6" fill="var(--bg)" /></svg>`;
-}
-function PlateDeco() {
-  return html`<svg class="plate-deco" viewBox="0 0 200 200" aria-hidden="true">
-    <circle cx="100" cy="100" r="97" fill="none" stroke="var(--on-accent-line)" stroke-width="2" />
-    <circle cx="100" cy="100" r="80" fill="none" stroke="var(--on-accent-line)" stroke-width="12" />
-    <circle cx="100" cy="100" r="34" fill="none" stroke="var(--on-accent-line)" stroke-width="2" />
-    <circle cx="100" cy="100" r="14" fill="var(--on-accent-line)" />
-    <text x="100" y="56" text-anchor="middle">20 KG</text>
-  </svg>`;
 }
 function Sheet({ title, onClose, full, footer, children, label }) {
   const ref = useRef(null);
@@ -199,71 +190,6 @@ function ColumnChart({ data, fmtY, fmtTip, h, label, empty }) {
         ${data[lastI].y > 0 && hi < 0 ? html`<text class="lbl-strong" x=${padL + band * lastI + band / 2} y=${Y(data[lastI].y) - 7} text-anchor=${lastI > 0 ? 'end' : 'middle'}>${fmtTip ? fmtTip(data[lastI].y) : NF0.format(data[lastI].y)}</text>` : null}
       </svg>
       ${hd ? html`<div class="tip" style=${`left:${clamp(padL + band * hi + band / 2, 70, W - 70)}px`}><b>${fmtTip ? fmtTip(hd.y) : NF0.format(hd.y)}</b>${hd.tip || hd.label}</div>` : null}`;
-  }
-  return html`<div class="chart" ref=${ref} style=${`height:${h}px`}>${body}</div>`;
-}
-// Horizontal bars: weekly sets per muscle against the 10–20 sets/week band.
-function MuscleBars({ rows, lo, hiB, label }) {
-  lo = lo || 10; hiB = hiB || 20;
-  const [ref, W] = useWidth();
-  const rh = 26, padT = 22, h = padT + rows.length * rh + 4;
-  let body = null;
-  if (W > 0) {
-    const labW = 92, valW = 34, iw = Math.max(40, W - labW - valW);
-    const max = Math.max(hiB + 4, ...rows.map(r => r.v));
-    const X = v => labW + v / max * iw;
-    const barPath = (x, y, w, hh) => { const r = Math.min(4, w / 2, hh / 2); return w <= 0 ? '' : `M${x},${y}H${x + w - r}Q${x + w},${y} ${x + w},${y + r}V${y + hh - r}Q${x + w},${y + hh} ${x + w - r},${y + hh}H${x}Z`; };
-    body = html`<svg width=${W} height=${h} role="img" aria-label=${label}>
-      <rect class="band" x=${X(lo)} y=${padT - 4} width=${X(hiB) - X(lo)} height=${rows.length * rh + 4} rx="4" />
-      <text x=${X(lo)} y="12" text-anchor="middle">${lo}</text><text x=${X(hiB)} y="12" text-anchor="middle">${hiB}</text>
-      <line class="base" x1=${labW} x2=${labW} y1=${padT - 4} y2=${padT + rows.length * rh} />
-      ${rows.map((r, i) => { const y = padT + i * rh; return html`<g key=${r.m}>
-        <text x=${labW - 8} y=${y + 15} text-anchor="end" class=${r.v >= lo ? 'lbl-strong' : ''}>${MUSCLES[r.m]}</text>
-        ${r.v > 0 ? html`<path class="bar" d=${barPath(labW, y + 6, X(r.v) - labW, 12)} />` : null}
-        <text x=${X(r.v) + 6} y=${y + 16}>${NF1.format(r.v)}</text></g>`; })}
-    </svg>`;
-  }
-  return html`<div class="chart" ref=${ref} style=${`height:${h}px`}>${body}</div>`;
-}
-// Calendar: 7 rows × N weeks, single-hue sequential steps by session volume.
-function CalendarHeat({ workouts, weeks }) {
-  const [ref, W] = useWidth();
-  const [hi, setHi] = useState(null);
-  const byDay = useMemo(() => { const m = {}; for (const w of workouts) { const k = dayKey(w.start); (m[k] || (m[k] = [])).push(w); } return m; }, [workouts]);
-  let body = null;
-  const h = 7 * 18 + 22;
-  if (W > 0) {
-    const labW = 18, gap = 3;
-    const cell = Math.max(8, Math.min(18, Math.floor((W - labW) / weeks) - gap));
-    const wk0 = startOfWeek(Date.now()) - (weeks - 1) * 7 * DAY;
-    const vols = Object.values(byDay).map(ws => ws.reduce((t, w) => t + (w.vol || workoutStats(w).vol), 0)).filter(v => v > 0).sort((a, b) => a - b);
-    const q = (p) => vols.length ? vols[Math.min(vols.length - 1, Math.floor(p * vols.length))] : 0;
-    const qs = [q(0.25), q(0.5), q(0.75)];
-    const level = (v) => v <= 0 ? 1 : v <= qs[0] ? 1 : v <= qs[1] ? 2 : v <= qs[2] ? 3 : 4;
-    const today = startOfDay(Date.now());
-    const cells = [], months = [];
-    let lastMonth = -1;
-    for (let c = 0; c < weeks; c++) {
-      const ws = startOfWeek(wk0 + c * 7 * DAY + 3 * DAY);
-      const mo = new Date(ws).getMonth();
-      if (mo !== lastMonth) { months.push({ c, label: cap(new Intl.DateTimeFormat('es-UY', { month: 'short' }).format(new Date(ws))).replace('.', '') }); lastMonth = mo; }
-      for (let r = 0; r < 7; r++) {
-        const d = new Date(ws); d.setDate(d.getDate() + r);
-        const t = d.getTime(); if (t > today) continue;
-        const k = dayKey(t); const list = byDay[k];
-        const v = list ? list.reduce((a, w) => a + (w.vol || workoutStats(w).vol), 0) : 0;
-        cells.push({ k, t, c, r, list, lv: list ? level(v) : 0, v });
-      }
-    }
-    const cx = c => labW + c * (cell + gap), cy = r => 18 + r * (cell + gap);
-    const hc = hi && cells.find(z => z.k === hi);
-    body = html`<svg width=${Math.min(W, labW + weeks * (cell + gap))} height=${18 + 7 * (cell + gap)} role="img" aria-label=${'Días entrenados en las últimas ' + weeks + ' semanas'} onPointerLeave=${() => setHi(null)}>
-      ${months.map(m => html`<text key=${'m' + m.c} x=${cx(m.c)} y="11">${m.label}</text>`)}
-      ${['L', '', 'X', '', 'V', '', 'D'].map((l, r) => l ? html`<text key=${'l' + r} x="0" y=${cy(r) + cell - 2}>${l}</text>` : null)}
-      ${cells.map(z => html`<rect key=${z.k} x=${cx(z.c)} y=${cy(z.r)} width=${cell} height=${cell} rx="3" fill=${`var(--heat-${z.lv})`} tabindex=${z.list ? 0 : null}
-        onPointerEnter=${() => setHi(z.k)} onFocus=${() => setHi(z.k)} onBlur=${() => setHi(null)}><title>${DF_DAYS.format(new Date(z.t)) + (z.list ? ': ' + z.list.map(w => w.name).join(', ') : ': descanso')}</title></rect>`)}
-    </svg>
-    ${hc ? html`<div class="tip" style=${`left:${clamp(cx(hc.c) + cell / 2, 80, W - 80)}px;top:${cy(hc.r) + cell + 22}px`}><b>${hc.list ? hc.list.map(w => w.name).join(' + ') : 'Descanso'}</b>${cap(DF_DAYS.format(new Date(hc.t)))}${hc.list ? ' · ' + fVol(hc.v) : ''}</div>` : null}`;
   }
   return html`<div class="chart" ref=${ref} style=${`height:${h}px`}>${body}</div>`;
 }

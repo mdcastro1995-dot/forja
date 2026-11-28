@@ -1,0 +1,947 @@
+{
+ "press_banca": {
+  "fdb": "Barbell_Bench_Press_-_Medium_Grip",
+  "puntos": [
+   "Escápulas juntas y abajo, con un arco leve en la espalda.",
+   "Bajá controlado hasta el pecho, a la altura del esternón.",
+   "Codos a unos 45° del torso; empujá la barra hacia arriba y un poco atrás."
+  ],
+  "yt": "Press de banca con barra técnica correcta"
+ },
+ "press_banca_manc": {
+  "fdb": "Dumbbell_Bench_Press",
+  "puntos": [
+   "Subí las mancuernas apoyándolas en los muslos y acostate con ellas.",
+   "Bajá hasta sentir el estiramiento del pecho, codos a 45°.",
+   "Empujá juntando un poco las mancuernas arriba, sin chocarlas."
+  ],
+  "yt": "Press de banca con mancuernas técnica correcta"
+ },
+ "press_pecho_maq": {
+  "fdb": "Leverage_Chest_Press",
+  "puntos": [
+   "Ajustá el asiento para que los mangos queden a la altura del pecho medio.",
+   "Espalda y escápulas pegadas al respaldo durante todo el recorrido.",
+   "Volvé lento hasta sentir el estiramiento, sin soltar el peso."
+  ],
+  "yt": "Press de pecho en máquina técnica correcta"
+ },
+ "press_declinado": {
+  "fdb": "Decline_Barbell_Bench_Press",
+  "puntos": [
+   "Trabá bien los pies en los rodillos antes de sacar la barra.",
+   "Bajá la barra a la parte baja del pecho.",
+   "Pedí que te alcancen la barra: desde esa posición cuesta sacarla solo."
+  ],
+  "yt": "Press declinado con barra técnica correcta"
+ },
+ "flexiones": {
+  "fdb": "Pushups",
+  "puntos": [
+   "Cuerpo en línea recta de la cabeza a los talones: apretá glúteos y abdomen.",
+   "Manos un poco más abiertas que los hombros, codos a 45°.",
+   "Bajá hasta casi tocar el piso con el pecho y empujá entero."
+  ],
+  "yt": "Flexiones de brazos técnica correcta"
+ },
+ "press_incl_barra": {
+  "fdb": "Barbell_Incline_Bench_Press_-_Medium_Grip",
+  "puntos": [
+   "Banco a 30–45°: más inclinado pasa a ser de hombros.",
+   "Bajá la barra a la parte alta del pecho, debajo de la clavícula.",
+   "Escápulas atrás y abajo; no despegues la cadera del banco."
+  ],
+  "yt": "Press inclinado con barra técnica correcta"
+ },
+ "press_incl_manc": {
+  "fdb": "Incline_Dumbbell_Press",
+  "puntos": [
+   "Banco a 30–45°, mancuernas a la altura del pecho alto.",
+   "Bajá controlado con los codos un poco por debajo de los hombros.",
+   "Empujá hacia arriba y adentro, sin trabar del todo los codos."
+  ],
+  "yt": "Press inclinado con mancuernas técnica correcta"
+ },
+ "press_incl_smith": {
+  "fdb": "Smith_Machine_Incline_Bench_Press",
+  "puntos": [
+   "Ubicá el banco para que la barra baje justo a la parte alta del pecho.",
+   "Destrabá la barra girando las muñecas y mantené las escápulas juntas.",
+   "Recorrido completo y controlado; dejá los seguros a la altura del pecho."
+  ],
+  "yt": "Press inclinado en Smith técnica correcta"
+ },
+ "press_incl_maq": {
+  "fdb": "Leverage_Incline_Chest_Press",
+  "puntos": [
+   "Asiento a una altura en la que los mangos queden a la línea de los hombros.",
+   "Espalda pegada al respaldo, pecho arriba.",
+   "Bajá lento hasta el estiramiento y empujá sin bloquear los codos."
+  ],
+  "yt": "Press inclinado en máquina técnica correcta"
+ },
+ "aperturas_manc": {
+  "fdb": "Dumbbell_Flyes",
+  "puntos": [
+   "Codos levemente flexionados y fijos todo el recorrido.",
+   "Abrí en arco hasta sentir el estiramiento del pecho, sin bajar de más.",
+   "Cerrá como si abrazaras un árbol, apretando el pecho arriba."
+  ],
+  "yt": "Aperturas con mancuernas técnica correcta"
+ },
+ "cruce_poleas": {
+  "fdb": "Cable_Crossover",
+  "puntos": [
+   "Un pie adelante y torso apenas inclinado para estar estable.",
+   "Codos levemente flexionados; llevá las manos en arco hacia el centro.",
+   "Volvé lento hasta sentir el estiramiento, sin dejar que el peso te tire."
+  ],
+  "yt": "Cruce de poleas técnica correcta"
+ },
+ "pec_deck": {
+  "fdb": "Butterfly",
+  "puntos": [
+   "Asiento a una altura en la que los brazos queden a la línea del pecho.",
+   "Espalda pegada al respaldo y hombros abajo.",
+   "Juntá adelante apretando el pecho y abrí lento."
+  ],
+  "yt": "Pec deck (contractora) técnica correcta"
+ },
+ "fondos": {
+  "fdb": "Dips_-_Chest_Version",
+  "puntos": [
+   "Inclinate un poco hacia adelante para cargar más el pecho.",
+   "Bajá hasta que los hombros queden a la altura de los codos, sin forzar.",
+   "Hombros lejos de las orejas durante todo el movimiento."
+  ],
+  "yt": "Fondos en paralelas técnica correcta"
+ },
+ "dominadas": {
+  "fdb": "Pullups",
+  "puntos": [
+   "Empezá colgado con los brazos estirados y hombros activos.",
+   "Subí llevando el pecho hacia la barra y los codos hacia las costillas.",
+   "Bajá controlado hasta estirar los brazos; sin balancearte."
+  ],
+  "yt": "Dominadas técnica correcta"
+ },
+ "dominadas_supinas": {
+  "fdb": "Chin-Up",
+  "puntos": [
+   "Agarre con las palmas hacia vos, a la altura de los hombros.",
+   "Tirá hasta pasar el mentón por encima de la barra.",
+   "Bajá lento hasta estirar del todo; no te balancees."
+  ],
+  "yt": "Dominadas supinas técnica correcta"
+ },
+ "dominadas_asistidas": {
+  "fdb": "Band_Assisted_Pull-Up",
+  "puntos": [
+   "Elegí una asistencia que te deje hacer todas las reps con buena técnica.",
+   "Subí llevando los codos hacia las costillas y el pecho a la barra.",
+   "Bajá controlado hasta estirar; andá bajando la asistencia con el tiempo."
+  ],
+  "yt": "Dominadas asistidas en máquina técnica correcta"
+ },
+ "jalon_pecho": {
+  "fdb": "Wide-Grip_Lat_Pulldown",
+  "puntos": [
+   "Trabá los muslos bajo el rodillo y agarrá un poco más abierto que los hombros.",
+   "Tirá la barra a la parte alta del pecho llevando los codos hacia abajo.",
+   "Subí controlado hasta estirar los brazos, sin tirarte atrás."
+  ],
+  "yt": "Jalón al pecho técnica correcta"
+ },
+ "jalon_neutro": {
+  "fdb": "V-Bar_Pulldown",
+  "puntos": [
+   "Con el agarre en V, palmas enfrentadas.",
+   "Llevá el mango al pecho con los codos pegados al cuerpo.",
+   "Estirá del todo arriba para trabajar el recorrido completo."
+  ],
+  "yt": "Jalón con agarre neutro técnica correcta"
+ },
+ "jalon_unilateral": {
+  "fdb": "One_Arm_Lat_Pulldown",
+  "puntos": [
+   "Sentado o arrodillado, torso firme y sin girar.",
+   "Tirá el codo hacia la cadera del mismo lado.",
+   "Dejá subir el brazo hasta estirar el dorsal antes de la siguiente."
+  ],
+  "yt": "Jalón unilateral en polea técnica correcta"
+ },
+ "remo_barra": {
+  "fdb": "Bent_Over_Barbell_Row",
+  "puntos": [
+   "Rodillas un poco flexionadas, torso inclinado unos 45° y espalda neutra.",
+   "Llevá la barra al abdomen, codos hacia atrás.",
+   "Bajá controlado sin redondear la espalda baja."
+  ],
+  "yt": "Remo con barra técnica correcta"
+ },
+ "remo_t": {
+  "fdb": "Bent_Over_Two-Arm_Long_Bar_Row",
+  "puntos": [
+   "Piernas a los costados de la barra, cadera atrás y espalda neutra.",
+   "Tirá el mango hacia el pecho bajo, juntando las escápulas.",
+   "No uses impulso de la espalda baja para subir el peso."
+  ],
+  "yt": "Remo en T técnica correcta"
+ },
+ "remo_manc": {
+  "fdb": "One-Arm_Dumbbell_Row",
+  "puntos": [
+   "Una mano y una rodilla en el banco; espalda paralela al piso.",
+   "Llevá la mancuerna hacia la cadera, no hacia el hombro.",
+   "Bajá hasta estirar el brazo sin girar el torso."
+  ],
+  "yt": "Remo con mancuerna a una mano técnica correcta"
+ },
+ "remo_polea": {
+  "fdb": "Seated_Cable_Rows",
+  "puntos": [
+   "Sentado con el torso derecho y rodillas levemente flexionadas.",
+   "Llevá el mango al abdomen juntando las escápulas.",
+   "Volvé estirando los brazos sin hamacar el torso."
+  ],
+  "yt": "Remo sentado en polea técnica correcta"
+ },
+ "remo_maq": {
+  "fdb": "Leverage_Iso_Row",
+  "puntos": [
+   "Pecho firme contra el apoyo y altura de asiento con los mangos a la línea de los hombros.",
+   "Tirá con los codos hacia atrás y juntá las escápulas.",
+   "Volvé lento hasta estirar del todo."
+  ],
+  "yt": "Remo con pecho apoyado en máquina técnica correcta"
+ },
+ "remo_invertido": {
+  "fdb": "Inverted_Row",
+  "puntos": [
+   "Cuerpo recto de la cabeza a los talones, como una plancha.",
+   "Llevá el pecho a la barra juntando las escápulas.",
+   "Más horizontal es más difícil: ajustá la altura de la barra."
+  ],
+  "yt": "Remo invertido técnica correcta"
+ },
+ "pullover_polea": {
+  "fdb": "Straight-Arm_Pulldown",
+  "puntos": [
+   "Brazos casi estirados y torso levemente inclinado hacia adelante.",
+   "Llevá la barra o la cuerda en arco hasta los muslos con el dorsal.",
+   "Subí lento hasta la altura de la cabeza sin doblar los codos."
+  ],
+  "yt": "Pullover en polea alta técnica correcta"
+ },
+ "peso_muerto": {
+  "fdb": "Barbell_Deadlift",
+  "puntos": [
+   "Barra pegada a las canillas, espalda neutra y pecho arriba.",
+   "Empujá el piso con las piernas y llevá la barra pegada al cuerpo.",
+   "Arriba, cadera adelante sin tirarte hacia atrás; bajá con la misma técnica."
+  ],
+  "yt": "Peso muerto técnica correcta"
+ },
+ "hiperextensiones": {
+  "fdb": "Hyperextensions_Back_Extensions",
+  "puntos": [
+   "El apoyo justo debajo de la cadera para poder flexionarte.",
+   "Bajá con la espalda neutra y subí apretando glúteos.",
+   "Subí hasta quedar en línea recta, sin arquear de más."
+  ],
+  "yt": "Hiperextensiones técnica correcta"
+ },
+ "press_militar": {
+  "fdb": "Standing_Military_Press",
+  "puntos": [
+   "De pie, glúteos y abdomen apretados para no arquear la espalda.",
+   "Barra desde la clavícula hacia arriba, pasando cerca de la cara.",
+   "Arriba, la cabeza pasa adelante y la barra queda sobre los pies."
+  ],
+  "yt": "Press militar con barra técnica correcta"
+ },
+ "press_hombro_manc": {
+  "fdb": "Dumbbell_Shoulder_Press",
+  "puntos": [
+   "Sentado con respaldo, mancuernas a la altura de las orejas.",
+   "Empujá hacia arriba sin chocarlas ni trabar los codos.",
+   "Bajá controlado hasta que los codos queden un poco debajo de los hombros."
+  ],
+  "yt": "Press de hombros con mancuernas técnica correcta"
+ },
+ "press_hombro_maq": {
+  "fdb": "Machine_Shoulder_Military_Press",
+  "puntos": [
+   "Asiento con los mangos a la altura de los hombros.",
+   "Espalda pegada al respaldo y abdomen firme.",
+   "Empujá sin bloquear los codos y bajá lento."
+  ],
+  "yt": "Press de hombros en máquina técnica correcta"
+ },
+ "press_arnold": {
+  "fdb": "Arnold_Dumbbell_Press",
+  "puntos": [
+   "Empezá con las palmas hacia vos a la altura del pecho.",
+   "Girá las muñecas mientras empujás hasta terminar con las palmas hacia adelante.",
+   "Hacé el giro inverso al bajar, sin apurarte."
+  ],
+  "yt": "Press Arnold técnica correcta"
+ },
+ "elev_laterales": {
+  "fdb": "Side_Lateral_Raise",
+  "puntos": [
+   "Codos apenas flexionados y torso quieto.",
+   "Subí hasta la altura de los hombros llevando los codos hacia afuera.",
+   "Bajá lento; mejor menos peso y sin balanceo."
+  ],
+  "yt": "Elevaciones laterales con mancuernas técnica correcta"
+ },
+ "elev_laterales_polea": {
+  "fdb": "Cable_Seated_Lateral_Raise",
+  "puntos": [
+   "Polea baja del lado contrario al brazo que trabaja.",
+   "Subí en arco hasta la altura del hombro con el codo apenas flexionado.",
+   "Bajá controlado: la polea mantiene la tensión abajo."
+  ],
+  "yt": "Elevaciones laterales en polea técnica correcta"
+ },
+ "elev_laterales_maq": {
+  "fdb": null,
+  "puntos": [
+   "Alineá el eje de la máquina con tus hombros.",
+   "Empujá con los codos hacia afuera, no con las manos.",
+   "Subí hasta la línea de los hombros y bajá lento."
+  ],
+  "yt": "Elevaciones laterales en máquina técnica correcta"
+ },
+ "elev_frontales": {
+  "fdb": "Front_Dumbbell_Raise",
+  "puntos": [
+   "Brazos casi estirados y torso quieto.",
+   "Subí hasta la altura de los ojos, sin pasarte.",
+   "Bajá lento; si te hamacás, bajá el peso."
+  ],
+  "yt": "Elevaciones frontales técnica correcta"
+ },
+ "face_pull": {
+  "fdb": "Face_Pull",
+  "puntos": [
+   "Polea a la altura de la cara, con cuerda.",
+   "Tirá hacia la frente abriendo la cuerda y llevando los codos altos.",
+   "Terminá con los pulgares apuntando atrás y las escápulas juntas."
+  ],
+  "yt": "Face pull técnica correcta"
+ },
+ "pajaros": {
+  "fdb": "Seated_Bent-Over_Rear_Delt_Raise",
+  "puntos": [
+   "Sentado e inclinado hacia adelante, pecho cerca de los muslos.",
+   "Abrí los brazos hacia los costados con los codos apenas flexionados.",
+   "Pensá en llevar las manos lejos, no en juntar las escápulas."
+  ],
+  "yt": "Pájaros con mancuernas técnica correcta"
+ },
+ "contractora_inversa": {
+  "fdb": "Reverse_Machine_Flyes",
+  "puntos": [
+   "Sentado mirando a la máquina, pecho contra el respaldo.",
+   "Abrí los brazos hacia atrás a la altura de los hombros.",
+   "Volvé lento sin dejar que las placas se toquen."
+  ],
+  "yt": "Contractora inversa técnica correcta"
+ },
+ "encogimientos_manc": {
+  "fdb": "Dumbbell_Shrug",
+  "puntos": [
+   "De pie con las mancuernas a los costados y los brazos estirados.",
+   "Subí los hombros hacia las orejas, sin girarlos.",
+   "Sostené un segundo arriba y bajá lento."
+  ],
+  "yt": "Encogimientos con mancuernas técnica correcta"
+ },
+ "encogimientos_barra": {
+  "fdb": "Barbell_Shrug",
+  "puntos": [
+   "Agarre al ancho de los hombros, barra contra los muslos.",
+   "Subí los hombros en línea recta hacia las orejas.",
+   "Sin doblar los codos: el movimiento es solo de los hombros."
+  ],
+  "yt": "Encogimientos con barra técnica correcta"
+ },
+ "curl_barra": {
+  "fdb": "Barbell_Curl",
+  "puntos": [
+   "Codos pegados al cuerpo y quietos.",
+   "Subí sin balancear el torso hasta contraer el bíceps.",
+   "Bajá lento hasta estirar del todo."
+  ],
+  "yt": "Curl con barra técnica correcta"
+ },
+ "curl_ez": {
+  "fdb": "EZ-Bar_Curl",
+  "puntos": [
+   "Agarrá la barra Z en la parte angulada para cuidar las muñecas.",
+   "Codos fijos a los costados del cuerpo.",
+   "Subí hasta contraer y bajá controlado hasta estirar."
+  ],
+  "yt": "Curl con barra Z técnica correcta"
+ },
+ "curl_manc": {
+  "fdb": "Dumbbell_Bicep_Curl",
+  "puntos": [
+   "Codos pegados al cuerpo; girá la palma hacia arriba al subir.",
+   "Subí sin balancear el torso.",
+   "Bajá lento hasta estirar del todo el brazo."
+  ],
+  "yt": "Curl con mancuernas técnica correcta"
+ },
+ "curl_inclinado": {
+  "fdb": "Incline_Dumbbell_Curl",
+  "puntos": [
+   "Banco a unos 45°, brazos colgando detrás del torso.",
+   "Subí sin adelantar los codos.",
+   "Bajá hasta estirar del todo para aprovechar el estiramiento."
+  ],
+  "yt": "Curl inclinado con mancuernas técnica correcta"
+ },
+ "curl_predicador": {
+  "fdb": "Preacher_Curl",
+  "puntos": [
+   "Axilas apoyadas arriba del banco, brazos sobre el apoyo.",
+   "Subí hasta contraer sin despegar los codos.",
+   "Bajá lento y sin trabar del todo el codo abajo."
+  ],
+  "yt": "Curl predicador técnica correcta"
+ },
+ "curl_polea": {
+  "fdb": "Standing_Biceps_Cable_Curl",
+  "puntos": [
+   "Frente a la polea baja, codos pegados al cuerpo.",
+   "Subí hasta contraer sin mover los codos hacia adelante.",
+   "Bajá lento: la polea mantiene la tensión todo el recorrido."
+  ],
+  "yt": "Curl en polea técnica correcta"
+ },
+ "curl_concentrado": {
+  "fdb": "Concentration_Curls",
+  "puntos": [
+   "Sentado, codo apoyado en la cara interna del muslo.",
+   "Subí la mancuerna hacia el hombro girando la palma.",
+   "Bajá hasta estirar del todo, sin apurarte."
+  ],
+  "yt": "Curl concentrado técnica correcta"
+ },
+ "curl_martillo": {
+  "fdb": "Hammer_Curls",
+  "puntos": [
+   "Palmas enfrentadas todo el recorrido.",
+   "Codos fijos a los costados.",
+   "Subí sin balanceo y bajá lento."
+  ],
+  "yt": "Curl martillo técnica correcta"
+ },
+ "curl_martillo_cuerda": {
+  "fdb": "Cable_Hammer_Curls_-_Rope_Attachment",
+  "puntos": [
+   "Cuerda en la polea baja, palmas enfrentadas.",
+   "Codos pegados al cuerpo mientras subís.",
+   "Bajá controlado hasta estirar los brazos."
+  ],
+  "yt": "Curl martillo en polea con cuerda técnica correcta"
+ },
+ "ext_polea_cuerda": {
+  "fdb": "Triceps_Pushdown_-_Rope_Attachment",
+  "puntos": [
+   "Codos pegados a los costados y quietos.",
+   "Empujá hacia abajo y abrí la cuerda al final.",
+   "Subí hasta que los antebrazos queden paralelos al piso, no más."
+  ],
+  "yt": "Extensión de tríceps en polea con cuerda técnica correcta"
+ },
+ "ext_polea_barra": {
+  "fdb": "Triceps_Pushdown",
+  "puntos": [
+   "Codos pegados al cuerpo; solo se mueven los antebrazos.",
+   "Empujá hasta estirar del todo y apretá el tríceps.",
+   "Subí lento sin dejar que los codos se adelanten."
+  ],
+  "yt": "Extensión de tríceps en polea con barra técnica correcta"
+ },
+ "patada_triceps": {
+  "fdb": "Tricep_Dumbbell_Kickback",
+  "puntos": [
+   "Torso inclinado y brazo pegado al cuerpo, paralelo al piso.",
+   "Estirá el codo hacia atrás hasta extender el brazo.",
+   "Bajá lento sin mover el brazo, solo el antebrazo."
+  ],
+  "yt": "Patada de tríceps técnica correcta"
+ },
+ "press_frances": {
+  "fdb": "EZ-Bar_Skullcrusher",
+  "puntos": [
+   "Acostado, brazos verticales y codos apuntando al techo.",
+   "Bajá la barra hacia la frente doblando solo los codos.",
+   "Extendé sin abrir los codos hacia afuera."
+  ],
+  "yt": "Press francés con barra Z técnica correcta"
+ },
+ "ext_sobre_cabeza": {
+  "fdb": "Cable_Rope_Overhead_Triceps_Extension",
+  "puntos": [
+   "De espaldas a la polea, cuerda detrás de la cabeza.",
+   "Codos junto a la cabeza y apuntando adelante.",
+   "Extendé hacia adelante y arriba, y volvé lento hasta el estiramiento."
+  ],
+  "yt": "Extensión sobre la cabeza en polea técnica correcta"
+ },
+ "ext_manc_cabeza": {
+  "fdb": "Standing_Dumbbell_Triceps_Extension",
+  "puntos": [
+   "Mancuerna con las dos manos detrás de la cabeza.",
+   "Codos cerca de la cabeza, apuntando al techo.",
+   "Extendé hasta arriba sin arquear la espalda."
+  ],
+  "yt": "Extensión con mancuerna sobre la cabeza técnica correcta"
+ },
+ "press_cerrado": {
+  "fdb": "Close-Grip_Barbell_Bench_Press",
+  "puntos": [
+   "Agarre al ancho de los hombros, no más cerrado.",
+   "Codos pegados al cuerpo al bajar.",
+   "Bajá a la parte baja del pecho y empujá con los tríceps."
+  ],
+  "yt": "Press de banca con agarre cerrado técnica correcta"
+ },
+ "fondos_banco": {
+  "fdb": "Bench_Dips",
+  "puntos": [
+   "Manos al borde del banco, dedos hacia adelante.",
+   "Bajá hasta que los codos formen unos 90°.",
+   "Mantené la espalda cerca del banco y los hombros abajo."
+  ],
+  "yt": "Fondos en banco técnica correcta"
+ },
+ "curl_muneca": {
+  "fdb": "Seated_Dumbbell_Palms-Up_Wrist_Curl",
+  "puntos": [
+   "Antebrazos apoyados en los muslos, muñecas fuera de la rodilla.",
+   "Subí solo con la muñeca, sin mover el antebrazo.",
+   "Bajá dejando rodar la mancuerna hacia los dedos."
+  ],
+  "yt": "Curl de muñeca técnica correcta"
+ },
+ "sentadilla": {
+  "fdb": "Barbell_Squat",
+  "puntos": [
+   "Barra sobre los trapecios, pies al ancho de los hombros.",
+   "Bajá con la cadera atrás y las rodillas en la línea de los pies.",
+   "Espalda neutra y talones apoyados; subí empujando el piso."
+  ],
+  "yt": "Sentadilla con barra técnica correcta"
+ },
+ "sentadilla_frontal": {
+  "fdb": "Front_Barbell_Squat",
+  "puntos": [
+   "Barra apoyada en los hombros, codos bien altos.",
+   "Torso lo más vertical posible al bajar.",
+   "Subí manteniendo los codos arriba para que no se caiga la barra."
+  ],
+  "yt": "Sentadilla frontal técnica correcta"
+ },
+ "sentadilla_hack": {
+  "fdb": "Hack_Squat",
+  "puntos": [
+   "Espalda pegada al respaldo y pies al medio de la plataforma.",
+   "Bajá hasta que los muslos queden paralelos o un poco más.",
+   "No bloquees las rodillas arriba."
+  ],
+  "yt": "Sentadilla hack técnica correcta"
+ },
+ "sentadilla_smith": {
+  "fdb": "Smith_Machine_Squat",
+  "puntos": [
+   "Pies un poco adelante de la barra.",
+   "Bajá controlado con la espalda neutra.",
+   "Subí empujando con todo el pie y sin trabar las rodillas."
+  ],
+  "yt": "Sentadilla en Smith técnica correcta"
+ },
+ "sentadilla_goblet": {
+  "fdb": "Goblet_Squat",
+  "puntos": [
+   "Sostené la pesa pegada al pecho, codos abajo.",
+   "Bajá entre las piernas con el torso erguido.",
+   "Rodillas hacia afuera y talones apoyados."
+  ],
+  "yt": "Sentadilla goblet técnica correcta"
+ },
+ "prensa": {
+  "fdb": "Leg_Press",
+  "puntos": [
+   "Espalda y cadera pegadas al respaldo todo el tiempo.",
+   "Bajá hasta unos 90° de rodilla sin que se despegue la cadera.",
+   "Empujá con todo el pie y no trabes las rodillas arriba."
+  ],
+  "yt": "Prensa de piernas técnica correcta"
+ },
+ "bulgaras": {
+  "fdb": "Split_Squat_with_Dumbbells",
+  "puntos": [
+   "Pie de atrás apoyado en el banco; el de adelante, a un paso largo.",
+   "Bajá en vertical hasta que la rodilla de atrás casi toque el piso.",
+   "Empujá con el talón de la pierna de adelante."
+  ],
+  "yt": "Sentadilla búlgara técnica correcta"
+ },
+ "zancadas": {
+  "fdb": "Dumbbell_Lunges",
+  "puntos": [
+   "Paso largo, torso derecho.",
+   "Bajá hasta que las dos rodillas formen unos 90°.",
+   "Empujá con el talón de adelante para volver."
+  ],
+  "yt": "Zancadas con mancuernas técnica correcta"
+ },
+ "step_up": {
+  "fdb": "Dumbbell_Step_Ups",
+  "puntos": [
+   "Apoyá el pie entero sobre el cajón.",
+   "Subí empujando con la pierna de arriba, sin impulsarte con la de abajo.",
+   "Bajá controlado."
+  ],
+  "yt": "Subidas al cajón técnica correcta"
+ },
+ "ext_cuadriceps": {
+  "fdb": "Leg_Extensions",
+  "puntos": [
+   "Rodilla alineada con el eje de la máquina.",
+   "Almohadilla apoyada por encima del tobillo.",
+   "Extendé del todo, sostené un segundo y bajá lento."
+  ],
+  "yt": "Extensión de cuádriceps técnica correcta"
+ },
+ "peso_muerto_rumano": {
+  "fdb": "Romanian_Deadlift",
+  "puntos": [
+   "Rodillas apenas flexionadas y fijas.",
+   "Llevá la cadera hacia atrás con la barra pegada a las piernas.",
+   "Bajá hasta sentir el estiramiento del isquio, con la espalda neutra."
+  ],
+  "yt": "Peso muerto rumano técnica correcta"
+ },
+ "peso_muerto_rumano_manc": {
+  "fdb": "Stiff-Legged_Dumbbell_Deadlift",
+  "puntos": [
+   "Mancuernas delante de los muslos, rodillas apenas flexionadas.",
+   "Cadera atrás y mancuernas pegadas a las piernas.",
+   "Subí apretando glúteos, sin arquear la espalda."
+  ],
+  "yt": "Peso muerto rumano con mancuernas técnica correcta"
+ },
+ "buenos_dias": {
+  "fdb": "Good_Morning",
+  "puntos": [
+   "Barra sobre los trapecios, rodillas apenas flexionadas.",
+   "Inclinate llevando la cadera hacia atrás con la espalda neutra.",
+   "Bajá solo hasta donde puedas sin redondear."
+  ],
+  "yt": "Buenos días técnica correcta"
+ },
+ "curl_femoral_tumbado": {
+  "fdb": "Lying_Leg_Curls",
+  "puntos": [
+   "Rodilla justo al borde del banco y cadera pegada.",
+   "Subí los talones hacia los glúteos.",
+   "Bajá lento sin dejar caer el peso."
+  ],
+  "yt": "Curl femoral tumbado técnica correcta"
+ },
+ "curl_femoral_sentado": {
+  "fdb": "Seated_Leg_Curl",
+  "puntos": [
+   "Rodilla alineada con el eje y muslo trabado.",
+   "Llevá los talones hacia abajo y atrás.",
+   "Volvé lento hasta estirar casi del todo."
+  ],
+  "yt": "Curl femoral sentado técnica correcta"
+ },
+ "curl_nordico": {
+  "fdb": "Natural_Glute_Ham_Raise",
+  "puntos": [
+   "Talones trabados y cuerpo recto de las rodillas a la cabeza.",
+   "Bajá lo más lento posible frenando con los isquios.",
+   "Ayudate con las manos para subir al principio."
+  ],
+  "yt": "Curl nórdico técnica correcta"
+ },
+ "hip_thrust": {
+  "fdb": "Barbell_Hip_Thrust",
+  "puntos": [
+   "Espalda alta apoyada en el banco, barra sobre la cadera (con almohadilla).",
+   "Subí la cadera hasta quedar en línea recta de las rodillas a los hombros.",
+   "Apretá los glúteos arriba y mirá hacia adelante, no al techo."
+  ],
+  "yt": "Hip thrust con barra técnica correcta"
+ },
+ "hip_thrust_maq": {
+  "fdb": "Barbell_Hip_Thrust",
+  "puntos": [
+   "Ajustá el cinto o la almohadilla sobre la cadera.",
+   "Subí hasta quedar en línea recta de rodillas a hombros.",
+   "Apretá los glúteos arriba un segundo y bajá lento."
+  ],
+  "yt": "Hip thrust en máquina técnica correcta"
+ },
+ "puente_gluteo": {
+  "fdb": "Butt_Lift_Bridge",
+  "puntos": [
+   "Acostado boca arriba, pies apoyados cerca de los glúteos.",
+   "Subí la cadera apretando glúteos, sin arquear la espalda baja.",
+   "Sostené un segundo arriba y bajá controlado."
+  ],
+  "yt": "Puente de glúteos técnica correcta"
+ },
+ "peso_muerto_sumo": {
+  "fdb": "Sumo_Deadlift",
+  "puntos": [
+   "Pies bien abiertos y puntas hacia afuera; manos adentro de las piernas.",
+   "Pecho arriba y rodillas empujando hacia afuera.",
+   "Subí con la barra pegada al cuerpo y terminá con la cadera adelante."
+  ],
+  "yt": "Peso muerto sumo técnica correcta"
+ },
+ "kb_swing": {
+  "fdb": "One-Arm_Kettlebell_Swings",
+  "puntos": [
+   "El movimiento sale de la cadera, no de los brazos.",
+   "Llevá la pesa atrás entre las piernas y proyectá la cadera adelante.",
+   "Arriba, cuerpo recto y glúteos apretados; no hagas sentadilla."
+  ],
+  "yt": "Swing con kettlebell técnica correcta"
+ },
+ "patada_gluteo": {
+  "fdb": "One-Legged_Cable_Kickback",
+  "puntos": [
+   "Tobillera en la polea baja y manos firmes en la máquina.",
+   "Llevá la pierna hacia atrás apretando el glúteo, sin arquear la espalda.",
+   "Volvé lento."
+  ],
+  "yt": "Patada de glúteo en polea técnica correcta"
+ },
+ "abduccion_maq": {
+  "fdb": "Thigh_Abductor",
+  "puntos": [
+   "Espalda pegada al respaldo.",
+   "Abrí las piernas empujando con la parte de afuera de las rodillas.",
+   "Volvé lento sin dejar que choquen las placas."
+  ],
+  "yt": "Abducción de cadera en máquina técnica correcta"
+ },
+ "gemelos_pie": {
+  "fdb": "Standing_Calf_Raises",
+  "puntos": [
+   "Punta de los pies en el borde y talones colgando.",
+   "Subí lo más alto posible y sostené un segundo.",
+   "Bajá hasta estirar del todo el gemelo."
+  ],
+  "yt": "Elevación de talones de pie técnica correcta"
+ },
+ "gemelos_sentado": {
+  "fdb": "Seated_Calf_Raise",
+  "puntos": [
+   "Almohadilla sobre los muslos, cerca de las rodillas.",
+   "Subí los talones lo más alto posible.",
+   "Bajá lento hasta estirar del todo."
+  ],
+  "yt": "Elevación de talones sentado técnica correcta"
+ },
+ "gemelos_prensa": {
+  "fdb": "Calf_Press_On_The_Leg_Press_Machine",
+  "puntos": [
+   "Solo la punta de los pies en el borde de la plataforma.",
+   "Empujá con los dedos sin doblar las rodillas.",
+   "No saques los seguros: si el pie resbala, la plataforma queda trabada."
+  ],
+  "yt": "Gemelos en prensa técnica correcta"
+ },
+ "plancha": {
+  "fdb": "Plank",
+  "puntos": [
+   "Antebrazos bajo los hombros y cuerpo en línea recta.",
+   "Apretá glúteos y abdomen; no dejes caer la cadera.",
+   "Respirá normal durante todo el tiempo."
+  ],
+  "yt": "Plancha técnica correcta"
+ },
+ "plancha_lateral": {
+  "fdb": "Side_Bridge",
+  "puntos": [
+   "Codo bajo el hombro y pies apilados.",
+   "Cadera arriba, cuerpo en línea recta.",
+   "Si cuesta mucho, apoyá la rodilla de abajo."
+  ],
+  "yt": "Plancha lateral técnica correcta"
+ },
+ "crunch": {
+  "fdb": "Crunches",
+  "puntos": [
+   "Manos en el pecho o al costado de la cabeza, sin tirar del cuello.",
+   "Despegá solo los hombros enrollando el tronco.",
+   "Bajá lento sin apoyar del todo la cabeza."
+  ],
+  "yt": "Crunch abdominal técnica correcta"
+ },
+ "crunch_polea": {
+  "fdb": "Cable_Crunch",
+  "puntos": [
+   "De rodillas frente a la polea alta, cuerda junto a la cabeza.",
+   "Enrollá el tronco llevando los codos hacia los muslos.",
+   "La cadera queda quieta: el movimiento es del abdomen."
+  ],
+  "yt": "Crunch en polea técnica correcta"
+ },
+ "elev_piernas": {
+  "fdb": "Hanging_Leg_Raise",
+  "puntos": [
+   "Colgado con los hombros activos y sin balanceo.",
+   "Subí las piernas enrollando la pelvis hacia arriba.",
+   "Bajá lento; con rodillas flexionadas es más fácil."
+  ],
+  "yt": "Elevación de piernas colgado técnica correcta"
+ },
+ "rueda_abdominal": {
+  "fdb": "Ab_Roller",
+  "puntos": [
+   "De rodillas, con la rueda debajo de los hombros.",
+   "Rodá hacia adelante con el abdomen apretado y sin hundir la espalda.",
+   "Volvé tirando con el abdomen; avanzá solo hasta donde controles."
+  ],
+  "yt": "Rueda abdominal técnica correcta"
+ },
+ "pallof": {
+  "fdb": "Pallof_Press",
+  "puntos": [
+   "De costado a la polea, mango a la altura del pecho.",
+   "Empujá los brazos al frente sin dejar que el torso gire.",
+   "Sostené un segundo y volvé al pecho."
+  ],
+  "yt": "Press Pallof técnica correcta"
+ },
+ "dead_bug": {
+  "fdb": "Dead_Bug",
+  "puntos": [
+   "Boca arriba, brazos al techo y rodillas a 90°.",
+   "Estirá brazo y pierna contrarios sin despegar la espalda baja.",
+   "Volvé y cambiá de lado, lento."
+  ],
+  "yt": "Dead bug técnica correcta"
+ },
+ "cinta": {
+  "fdb": "Walking_Treadmill",
+  "puntos": [
+   "Pasos naturales, mirando al frente.",
+   "Sin agarrarte de las barandas salvo para mantener el equilibrio.",
+   "Para subir la intensidad, usá la inclinación antes que la velocidad."
+  ],
+  "yt": "Cinta (caminadora) técnica correcta"
+ },
+ "bici": {
+  "fdb": "Bicycling_Stationary",
+  "puntos": [
+   "Asiento a una altura en la que la rodilla quede apenas flexionada abajo.",
+   "Pedaleo redondo, sin rebotar en el asiento.",
+   "Ajustá la resistencia para poder mantener el ritmo."
+  ],
+  "yt": "Bicicleta fija técnica correcta"
+ },
+ "eliptico": {
+  "fdb": "Elliptical_Trainer",
+  "puntos": [
+   "Pies enteros apoyados en los pedales.",
+   "Torso derecho, sin colgarte de los mangos.",
+   "Usá los brazos para sumar trabajo de tren superior."
+  ],
+  "yt": "Elíptico técnica correcta"
+ },
+ "remo_ergo": {
+  "fdb": "Rowing_Stationary",
+  "puntos": [
+   "Orden: piernas, después cadera y al final brazos.",
+   "Al volver, al revés: brazos, cadera y piernas.",
+   "Espalda neutra; la fuerza sale de las piernas."
+  ],
+  "yt": "Remo ergómetro técnica correcta"
+ },
+ "escaladora": {
+  "fdb": "Stairmaster",
+  "puntos": [
+   "Pie entero en cada escalón.",
+   "Torso derecho, sin apoyar el peso en las barandas.",
+   "Ritmo constante en el que puedas respirar bien."
+  ],
+  "yt": "Escaladora técnica correcta"
+ },
+ "soga": {
+  "fdb": "Rope_Jumping",
+  "puntos": [
+   "Saltos bajos, sobre la punta de los pies.",
+   "Codos cerca del cuerpo; la soga se mueve con las muñecas.",
+   "Empezá con tandas cortas y descansos."
+  ],
+  "yt": "Saltar la soga técnica correcta"
+ },
+ "c_banca_bo": {
+  "fdb": null,
+  "puntos": [
+   "Mismo armado que el top set: escápulas juntas y pies firmes.",
+   "Peso al 85–90% del top set; reps limpias, sin llegar al fallo.",
+   "Bajá controlado al pecho y empujá parejo."
+  ],
+  "yt": null
+ },
+ "c_ext_unilateral": {
+  "fdb": null,
+  "puntos": [
+   "Codo pegado al cuerpo y quieto.",
+   "Extendé hasta estirar del todo y apretá el tríceps.",
+   "Volvé lento sin que el codo se adelante."
+  ],
+  "yt": null
+ },
+ "c_prensa_uni": {
+  "fdb": null,
+  "puntos": [
+   "Solo la pierna sana; la otra descansa fuera de la plataforma.",
+   "Pie al centro de la plataforma y cadera pegada al respaldo.",
+   "Usá menos peso que con dos piernas y bajá controlado."
+  ],
+  "yt": null
+ },
+ "c_remo_polea_uni": {
+  "fdb": null,
+  "puntos": [
+   "Sentado, torso firme y sin girar hacia el brazo que tira.",
+   "Llevá el codo hacia atrás pegado al cuerpo.",
+   "Estirá del todo adelante dejando que el hombro acompañe."
+  ],
+  "yt": null
+ },
+ "c_ergo_brazos": {
+  "fdb": null,
+  "puntos": [
+   "Sentado derecho, con el eje a la altura de los hombros.",
+   "Pedaleo redondo y parejo con los brazos.",
+   "Ritmo en el que puedas hablar si es zona 2."
+  ],
+  "yt": null
+ },
+ "c_natacion": {
+  "fdb": null,
+  "puntos": [
+   "Pullbuoy entre los muslos para no patear.",
+   "Brazada larga y respiración rítmica.",
+   "Si el tobillo molesta, cortá la serie."
+  ],
+  "yt": null
+ }
+}
