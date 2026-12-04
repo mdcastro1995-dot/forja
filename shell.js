@@ -24,9 +24,9 @@
     var c = cfg();
     var o = el('<div class="sh-wrap" id="sh-overlay" role="dialog" aria-modal="true" aria-label="Clave del entrenador"><div class="sh-in">' +
       '<h1>Clave del entrenador</h1>' +
-      '<p>El entrenador de la visita mensual usa Claude con tu clave de la API de Anthropic. Queda guardada solo en este teléfono.</p>' +
+      '<p>El coach usa Claude con tu clave de la API de Anthropic. Queda guardada solo en este teléfono y solo viaja a Anthropic.</p>' +
       '<label class="field"><span class="lbl">Anthropic · API key</span><input id="sh-ai" class="input" type="password" autocomplete="off" autocapitalize="off" spellcheck="false" placeholder="sk-ant-…"></label>' +
-      '<p class="sh-small">Usa Claude Opus 5.5 y se cobra en tu cuenta de Anthropic: unos centavos por visita.</p>' +
+      '<p class="sh-small">Usa Claude Opus 5.5 y se cobra en tu cuenta de Anthropic: cada mensaje cuesta centavos; armar la semana, un poco más.</p>' +
       '<div class="sh-msg" role="alert"></div>' +
       '<div class="sh-row"><button class="btn" id="sh-cancel">Cancelar</button><button class="btn primary" id="sh-save">Guardar</button></div>' +
       (c.aiKey ? '<button class="btn ghost" id="sh-del">Borrar la clave de este teléfono</button>' : '') +
@@ -44,9 +44,26 @@
   }
 
   /* ---------- Claude por la API de Anthropic ---------- */
+  /* Errores de la API → mensajes claros en castellano (el chat los muestra tal cual). */
+  function mapErr(e, signal) {
+    if (e && e.code && typeof e.code === 'string' && !e.status && e.message && !e.error) return e; // ya es nuestro
+    if ((signal && signal.aborted) || (e && e.name === 'APIUserAbortError')) return { code: 'cancelled', message: 'Cancelado' };
+    var st = e && e.status;
+    var api = (e && e.error && e.error.error && e.error.error.message) || (e && e.message) || '';
+    if (st === 401 || st === 403) return { code: 'not_granted', message: 'Anthropic no acepta la clave (' + st + '). Revisala en Ajustes: tiene que ser una API key activa de console.anthropic.com.' };
+    if (/credit balance|billing|purchase credits/i.test(api)) return { code: 'no_credit', message: 'Tu cuenta de Anthropic no tiene saldo. Cargá crédito en console.anthropic.com → Billing y probá de nuevo.' };
+    if (st === 404) return { code: 'upstream_error', message: 'Tu clave no tiene acceso al modelo ' + (cfg().model || MODEL_DEFAULT) + '. (' + api + ')' };
+    if (st === 413) return { code: 'prompt_too_large', message: 'Hay demasiados datos para una sola consulta.' };
+    if (st === 429) return { code: 'rate_limited', message: 'Llegaste al límite de uso de tu clave. Esperá un minuto y probá de nuevo.' };
+    if (st === 529 || (st >= 500 && st < 600)) return { code: 'upstream_error', message: 'Anthropic está saturado o con problemas (' + st + '). Probá de nuevo en un rato.' };
+    if (st === 400) return { code: 'upstream_error', message: 'Anthropic rechazó la consulta: ' + api };
+    if (!st) return { code: 'upstream_error', message: 'No hay conexión con Anthropic. Revisá internet y probá de nuevo.' };
+    return { code: 'upstream_error', message: 'Error ' + st + ' de Anthropic: ' + api };
+  }
   var clientP = null;
   function client() {
-    if (!clientP) clientP = import(SDK_URL).then(function (m) { var A = m.default || m.Anthropic; return new A({ apiKey: cfg().aiKey, dangerouslyAllowBrowser: true }); });
+    if (!clientP) clientP = import(SDK_URL).then(function (m) { var A = m.default || m.Anthropic; return new A({ apiKey: cfg().aiKey, dangerouslyAllowBrowser: true }); })
+      .catch(function () { clientP = null; throw { code: 'upstream_error', message: 'No se pudo cargar la conexión con Claude. Revisá internet y probá de nuevo.' }; });
     return clientP;
   }
   function sample(input, opts) {
@@ -63,19 +80,11 @@
         messages: turns.map(function (t) { return { role: t.role, content: t.content }; }),
       }, { signal: opts.signal });
     }).then(function (resp) {
-      if (resp.stop_reason === 'refusal') throw { code: 'refused', message: 'Claude declinó la consulta' };
+      if (resp.stop_reason === 'refusal') throw { code: 'refused', message: 'Claude no quiso responder esta consulta. Probá reformularla.' };
       var text = resp.content.filter(function (b) { return b.type === 'text'; }).map(function (b) { return b.text; }).join('');
       if (!text.trim()) throw { code: 'empty_completion', message: 'Respuesta vacía' };
       return { text: text, truncated: resp.stop_reason === 'max_tokens', modelApplied: resp.model };
-    }).catch(function (e) {
-      if (e && e.code && typeof e.code === 'string' && !e.status) throw e;
-      if (opts.signal && opts.signal.aborted) throw { code: 'cancelled', message: 'Cancelado' };
-      var st = e && e.status;
-      if (st === 401 || st === 403) throw { code: 'not_granted', message: 'La clave de Anthropic no es válida. Revisala en Ajustes.' };
-      if (st === 429) throw { code: 'rate_limited', message: 'Límite de uso alcanzado' };
-      if (st === 400 && e.message && /credit|balance/i.test(e.message)) throw { code: 'rate_limited', message: 'Tu cuenta de Anthropic no tiene saldo.' };
-      throw { code: 'upstream_error', message: (e && e.message) || 'Error de red' };
-    });
+    }).catch(function (e) { throw mapErr(e, opts.signal); });
   }
   function parseJSON(t) {
     try { return JSON.parse(t); } catch (e) {}
@@ -104,19 +113,11 @@
       st.on('text', function (d) { full += d; if (o.onText) o.onText(d, full); });
       return st.finalMessage();
     }).then(function (resp) {
-      if (resp.stop_reason === 'refusal') throw { code: 'refused', message: 'Claude declinó la consulta' };
+      if (resp.stop_reason === 'refusal') throw { code: 'refused', message: 'Claude no quiso responder esta consulta. Probá reformularla.' };
       var text = resp.content.filter(function (b) { return b.type === 'text'; }).map(function (b) { return b.text; }).join('');
       if (!text.trim()) throw { code: 'empty_completion', message: 'Respuesta vacía' };
       return { text: text, usage: resp.usage };
-    }).catch(function (e) {
-      if (e && e.code && typeof e.code === 'string' && !e.status) throw e;
-      if (o.signal && o.signal.aborted) throw { code: 'cancelled', message: 'Cancelado' };
-      var st = e && e.status;
-      if (st === 401 || st === 403) throw { code: 'not_granted', message: 'La clave de Anthropic no es válida. Revisala en Ajustes.' };
-      if (st === 429) throw { code: 'rate_limited', message: 'Límite de uso alcanzado' };
-      if (st === 400 && e.message && /credit|balance/i.test(e.message)) throw { code: 'rate_limited', message: 'Tu cuenta de Anthropic no tiene saldo.' };
-      throw { code: 'upstream_error', message: (e && e.message) || 'Error de red' };
-    });
+    }).catch(function (e) { throw mapErr(e, o.signal); });
   };
   sample.json = function (input, opts) {
     var extra = '\n\nTu respuesta se va a leer automáticamente: respondé solo con el JSON pedido, sin texto antes ni después.';

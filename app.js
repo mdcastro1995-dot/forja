@@ -1765,7 +1765,7 @@ async function askCoach(text) {
     if (notes.length) A.profile(p => { p.coach = p.coach || {}; p.coach.notes = (p.coach.notes || []).concat(notes.map(n => ({ id: n.nid, text: n.text, d: dayKey(Date.now()) }))).slice(-30); });
   } catch (e) {
     const cancelled = e && e.code === 'cancelled';
-    updChat(id, { text: cancelled ? (latest.split('<ui>')[0].trim() || 'Cancelado.') : (e && e.code === 'not_granted' && e.message ? e.message : sampleErr(e)), streaming: false, err: !cancelled, blocks: [] });
+    updChat(id, { text: cancelled ? (latest.split('<ui>')[0].trim() || 'Cancelado.') : (SHELL && e && e.message ? e.message : sampleErr(e)), streaming: false, err: !cancelled, blocks: [] });
   }
   if (coachCtl === ac) coachCtl = null;
   saveChat();
